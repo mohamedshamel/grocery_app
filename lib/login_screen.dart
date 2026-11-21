@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/home_screen.dart';
+import 'package:grothy_app/widgets/button_action.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -80,24 +82,17 @@ class LoginScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 30),
                 InkWell(
-                  onTap: () {},
-                  child: Container(
-                    padding: EdgeInsets.symmetric(vertical: 24.5),
-                    width: double.infinity,
-                    decoration: BoxDecoration(
-                      color: Color(0xff53B175),
-                      borderRadius: BorderRadius.circular(19),
-                    ),
-                    child: Text(
-                      "Log In",
-                      style: TextStyle(
-                        color: Color(0xffFFF9FF),
-                        fontSize: 18,
-                        fontWeight: FontWeight.w600,
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) {
+                          return HomeScreen();
+                        },
                       ),
-                      textAlign: TextAlign.center,
-                    ),
-                  ),
+                    );
+                  },
+                  child: ButtonAction(color: Color(0xff53B175), text: "Login"),
                 ),
                 SizedBox(height: 25),
                 Row(

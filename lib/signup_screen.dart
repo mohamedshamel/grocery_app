@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/login_screen.dart';
+import 'package:grothy_app/widgets/button_action.dart';
 
-class SinginScreen extends StatelessWidget {
-  const SinginScreen({super.key});
+class SignupScreen extends StatelessWidget {
+  const SignupScreen({super.key});
 
   @override
   Widget build(context) {
@@ -106,22 +108,20 @@ class SinginScreen extends StatelessWidget {
                 ),
                 SizedBox(height: 30.03),
 
-                Container(
-                  width: double.infinity,
-                  padding: EdgeInsets.symmetric(vertical: 24.5),
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(19),
-                    color: Color(0xff53B175),
-                  ),
-                  child: Center(
-                    child: Text(
-                      "Sign Up",
-                      style: TextStyle(
-                        color: Color(0xffFFF9FF),
-                        fontSize: 18,
-                        fontWeight: FontWeight.w600,
+                InkWell(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) {
+                          return LoginScreen();
+                        },
                       ),
-                    ),
+                    );
+                  },
+                  child: ButtonAction(
+                    color: Color(0xff53B175),
+                    text: "Sign Up",
                   ),
                 ),
                 SizedBox(height: 25),
