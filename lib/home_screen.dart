@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:grothy_app/widgets/card_scroll.dart';
 import 'package:grothy_app/widgets/departments.dart';
 
@@ -168,39 +167,7 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
       ),
-      bottomNavigationBar: BottomNavigationBar(
-        type: BottomNavigationBarType.fixed,
-        unselectedLabelStyle: TextStyle(
-          fontSize: 12,
-          fontWeight: FontWeight.w600,
-          color: Color(0xff181725),
-        ),
 
-        backgroundColor: Colors.white,
-        items: [
-          BottomNavigationBarItem(
-            icon: Image.asset("assets/Shop.png"),
-            label: "Shop",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.manage_search_outlined, color: Colors.black),
-
-            label: "Explore",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.shopping_cart_outlined, color: Colors.black),
-            label: "Cart",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.favorite_outline, color: Colors.black),
-            label: "Favourite",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.person_outline, color: Colors.black),
-            label: "account",
-          ),
-        ],
-      ),
     );
   }
 }

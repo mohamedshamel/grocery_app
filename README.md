@@ -18,7 +18,7 @@ samples, guidance on mobile development, and a full API reference.
 
 
 
-The new task includes a Home screen at the end. SizedBox was used for the images inside the cards to prevent overflow, and additional external images were added.
+The new task in end and Continued working on the remaining parts of the project and created four screens using **GridView**. Also implemented navigation between two screens through a container icon.
 
 
 frist screen:"login"
@@ -27,3 +27,16 @@ second screen:"signup"
 ![alt text](6046591758772146404_121.jpg)
 thard screen :"home"
 ![alt text](5769463761411445091_121.jpg)
+
+exploreScreen:
+![alt text](5796346142105736397_121.jpg)
+ 
+
+ beveragesScreen:
+ ![alt text](5796346142105736400_121.jpg)
+
+ cartscreen:
+ ![alt text](5796346142105736399_121.jpg)
+
+ favouriteScreen:
+![alt text](5796346142105736401_121.jpg)

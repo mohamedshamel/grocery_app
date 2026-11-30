@@ -120,8 +120,10 @@ class SignupScreen extends StatelessWidget {
                     );
                   },
                   child: ButtonAction(
+                    margin: 0,
                     color: Color(0xff53B175),
                     text: "Sign Up",
+                    textcolor: Colors.white,
                   ),
                 ),
                 SizedBox(height: 25),

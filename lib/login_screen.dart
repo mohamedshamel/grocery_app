@@ -92,7 +92,12 @@ class LoginScreen extends StatelessWidget {
                       ),
                     );
                   },
-                  child: ButtonAction(color: Color(0xff53B175), text: "Login"),
+                  child: ButtonAction(
+                    margin: 0,
+                    color: Color(0xff53B175),
+                    text: "Login",
+                    textcolor: Colors.white,
+                  ),
                 ),
                 SizedBox(height: 25),
                 Row(
