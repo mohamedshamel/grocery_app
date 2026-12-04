@@ -84,7 +84,7 @@ class DepermantProduct extends StatelessWidget {
         decoration: BoxDecoration(
           color: findProd.contanircolor,
           borderRadius: BorderRadius.circular(18),
-          border: Border.all(color: Color(0xff53b175b2)),
+          border: Border.all(color: Color(0xFF53b175b2)),
         ),
         child: Column(
           children: [

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grothy_app/widgets/button_action.dart';
+import 'package:grothy_app/widgets/dialog_erro.dart';
 import 'package:grothy_app/widgets/model_product.dart';
 
 class FavoruriteScreen extends StatelessWidget {
@@ -26,11 +27,17 @@ class FavoruriteScreen extends StatelessWidget {
             ),
           ),
           // FavoiItem(),
-          ButtonAction(
-            margin: 25,
-            color: Color(0xff53B175),
-            text: 'Add All To Cart',
-            textcolor: Colors.white,
+          InkWell(
+            onTap: () {
+              showDialog(context: context, builder: (context) => DialogErro());
+            },
+
+            child: ButtonAction(
+              margin: 25,
+              color: Color(0xff53B175),
+              text: 'Add All To Cart',
+              textcolor: Colors.white,
+            ),
           ),
           SizedBox(height: 15),
         ],
@@ -78,3 +85,4 @@ class FavoiItem extends StatelessWidget {
     );
   }
 }
+

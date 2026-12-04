@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/order_accepted_screen.dart';
 import 'package:grothy_app/widgets/button_action.dart';
+import 'package:grothy_app/widgets/context_sheet_bottom.dart';
 import 'package:grothy_app/widgets/model_product.dart';
 
 class CartScreen extends StatelessWidget {
@@ -33,11 +35,19 @@ class CartScreen extends StatelessWidget {
           SizedBox(height: 20),
           Divider(),
 
-          ButtonAction(
-            margin: 25,
-            color: Color(0xff53B175),
-            text: 'Add All To Cart',
-            textcolor: Colors.white,
+          InkWell(
+            onTap: () {
+              showModalBottomSheet(
+                context: context,
+                builder: (context) => BottomSheetbody(),
+              );
+            },
+            child: ButtonAction(
+              margin: 25,
+              color: Color(0xff53B175),
+              text: 'Add All To Cart',
+              textcolor: Colors.white,
+            ),
           ),
           SizedBox(height: 15),
         ],
@@ -120,3 +130,123 @@ class CartItem extends StatelessWidget {
     );
   }
 }
+
+class BottomSheetbody extends StatelessWidget {
+  const BottomSheetbody({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 25, vertical: 30),
+      child: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Text(
+                  "Checkout",
+                  style: TextStyle(
+                    fontSize: 24,
+                    fontWeight: FontWeight.w600,
+                    color: Color(0xff181725),
+                  ),
+                ),
+                Spacer(),
+                Icon(Icons.close, color: Colors.black),
+              ],
+            ),
+            SizedBox(height: 30),
+            Divider(),
+
+            ContextSheetBottom(
+              text: "Delivery",
+              widget: Text(
+                "Total Cost",
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+              ),
+            ),
+            Divider(height: 22, endIndent: 25, indent: 25),
+            ContextSheetBottom(
+              text: "Pament",
+              widget: Image.asset("assets/card.png"),
+            ),
+            Divider(height: 22, endIndent: 25, indent: 25),
+            ContextSheetBottom(
+              text: "Promo Code",
+              widget: Text(
+                "Pick discount",
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+              ),
+            ),
+            Divider(height: 22, endIndent: 25, indent: 25),
+            ContextSheetBottom(
+              text: "Total Cost",
+              widget: Text(
+                "\$13.97",
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600),
+              ),
+            ),
+            Divider(height: 22, endIndent: 25, indent: 25),
+            Text(
+              "By placing an order you agree to our",
+              style: TextStyle(
+                fontWeight: FontWeight.w600,
+                color: Color(0xff7C7C7C),
+              ),
+              textAlign: TextAlign.start,
+            ),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text("Terms", style: TextStyle(fontWeight: FontWeight.w600)),
+                Text(
+                  "And",
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: Color(0xff7C7C7C),
+                  ),
+                ),
+                Text(
+                  "Conditions",
+                  style: TextStyle(fontWeight: FontWeight.w600),
+                ),
+              ],
+            ),
+            InkWell(
+              onTap: () {
+
+
+                 Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) {
+                          return OrderAcceptedScreen();
+                        },
+                      ),
+                    );
+
+
+                // Navigator.push(
+                //   context,
+                //   MaterialPageRoute(
+                //     builder: (context) {
+                //       return OrderAcceptedScreen();
+                //     },
+                //   ),
+                // );
+              },
+              child: ButtonAction(
+                textcolor: Colors.white,
+                color: Color(0xff53B175),
+                text: "Place Order",
+                margin: 5,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+

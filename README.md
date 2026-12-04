@@ -40,3 +40,12 @@ exploreScreen:
 
  favouriteScreen:
 ![alt text](5796346142105736401_121.jpg)
+
+checkout_screen:
+![alt text](cheekout.jpg)
+ 
+ order_accepted_scrren:
+ ![alt text](orderacceptet.jpg)
+
+ Erro_screen:
+![alt text](erro-1.jpg)
