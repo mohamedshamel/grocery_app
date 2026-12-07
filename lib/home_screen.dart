@@ -1,6 +1,8 @@
+import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:grothy_app/widgets/card_scroll.dart';
 import 'package:grothy_app/widgets/departments.dart';
+import 'package:grothy_app/widgets/slider.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -65,6 +67,10 @@ class HomeScreen extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: 30),
+                HomeSlider(),
+
+                SizedBox(height: 30),
+
                 Department(
                   textdepart: 'Exclusive Offer',
                   textseeall: 'See all',
@@ -167,7 +173,6 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
       ),
-
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grothy_app/bottom_nav_bar.dart';
+import 'package:grothy_app/splash_screen.dart';
 
 class GroceryApp extends StatelessWidget {
   const GroceryApp({super.key});
