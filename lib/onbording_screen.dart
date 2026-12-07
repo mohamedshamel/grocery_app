@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/signup_screen.dart';
 import 'package:grothy_app/widgets/button_action.dart';
 
 class OnbordingScreen extends StatelessWidget {
@@ -34,10 +35,18 @@ class OnbordingScreen extends StatelessWidget {
                 style: TextStyle(fontSize: 16, color: Color(0xffFCFCFCB2)),
               ),
               SizedBox(height: 10),
-              ButtonAction(
-                color: Color(0xff53B175),
-                text: "Get Started",
-                margin: 2,
+              InkWell(
+                onTap: () {
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(builder: (context) => SignupScreen()),
+                  );
+                },
+                child: ButtonAction(
+                  color: Color(0xff53B175),
+                  text: "Get Started",
+                  margin: 2,
+                ),
               ),
             ],
           ),

@@ -49,3 +49,19 @@ checkout_screen:
 
  Erro_screen:
 ![alt text](erro-1.jpg)
+
+
+
+
+splashscreen: 
+![alt text](splashscreen.jpg)
+
+
+onbording screen :
+![alt text](onpodingscreen.jpg)
+
+
+slider:
+![alt text](slider.jpg)
+
+
