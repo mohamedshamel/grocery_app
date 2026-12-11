@@ -137,11 +137,14 @@ class SignupScreen extends StatelessWidget {
                         fontWeight: FontWeight.w600,
                       ),
                     ),
-                    Text(
-                      "Singup",
-                      style: TextStyle(
-                        color: Color(0xff53B175),
-                        fontWeight: FontWeight.w600,
+                    InkWell(
+                      onTap:() => Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>LoginScreen())),
+                      child: Text(
+                        "Login",
+                        style: TextStyle(
+                          color: Color(0xff53B175),
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                     ),
                   ],

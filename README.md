@@ -1,67 +1,47 @@
-# grothy_app
+<h1 align="center">🥕 Nectar – Grocery Shopping App</h1>
+<p align="center">A Flutter UI project for a modern grocery shopping experience.</p>
 
-A new Flutter project.
+## App Screenshots
 
-## Getting Started
+### Getting Started
 
-This project is a starting point for a Flutter application.
+<table>
+  <tr>
+    <td align="center"><b>Splash</b><br><img src="screenshots/splash.jpg" width="200" alt="Splash screen"></td>
+    <td align="center"><b>Welcome</b><br><img src="screenshots/welcome.jpg" width="200" alt="Welcome screen"></td>
+    <td align="center"><b>Sign Up</b><br><img src="screenshots/sign_up.jpg" width="200" alt="Sign Up screen"></td>
+  </tr>
+</table>
 
-A few resources to get you started if this is your first Flutter project:
+### Shopping & Discovery
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+<table>
+  <tr>
+    <td align="center"><b>Home</b><br><img src="screenshots/home.jpg" width="200" alt="Home screen"></td>
+    <td align="center"><b>Explore</b><br><img src="screenshots/explore.jpg" width="200" alt="Explore screen"></td>
+    <td align="center"><b>Beverages</b><br><img src="screenshots/beverages.jpg" width="200" alt="Beverages screen"></td>
+    <td align="center"><b>Filters</b><br><img src="screenshots/filters.jpg" width="200" alt="Filters screen"></td>
+  </tr>
+</table>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Cart & Account
 
+<table>
+  <tr>
+    <td align="center"><b>Cart</b><br><img src="screenshots/cart.jpg" width="200" alt="Cart screen"></td>
+    <td align="center"><b>Favourites</b><br><img src="screenshots/favourites.jpg" width="200" alt="Favourites screen"></td>
+    <td align="center"><b>Account</b><br><img src="screenshots/account.jpg" width="200" alt="Account screen"></td>
+  </tr>
+</table>
 
+---
+<p align="center">Nectar • Grocery Shopping UI</p>
+## StatefulWidget Demonstration
 
+<p align="center">
+  <img src="screenshots/stateful_widget.jpg" width="200"/>
+</p>
 
-The new task in end and Continued working on the remaining parts of the project and created four screens using **GridView**. Also implemented navigation between two screens through a container icon.
-
-
-frist screen:"login"
-![alt text](6046591758772146407_121.jpg)
-second screen:"signup"
-![alt text](6046591758772146404_121.jpg)
-thard screen :"home"
-![alt text](5769463761411445091_121.jpg)
-
-exploreScreen:
-![alt text](5796346142105736397_121.jpg)
- 
-
- beveragesScreen:
- ![alt text](5796346142105736400_121.jpg)
-
- cartscreen:
- ![alt text](5796346142105736399_121.jpg)
-
- favouriteScreen:
-![alt text](5796346142105736401_121.jpg)
-
-checkout_screen:
-![alt text](cheekout.jpg)
- 
- order_accepted_scrren:
- ![alt text](orderacceptet.jpg)
-
- Erro_screen:
-![alt text](erro-1.jpg)
-
-
-
-
-splashscreen: 
-![alt text](splashscreen.jpg)
-
-
-onbording screen :
-![alt text](onpodingscreen.jpg)
-
-
-slider:
-![alt text](slider.jpg)
-
-
+> **Note:** This screen was created for educational purposes to
+> demonstrate the use of StatefulWidget in Flutter.
+> It is temporary and will be removed after project submission.

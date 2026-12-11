@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/bottom_nav_bar.dart';
 import 'package:grothy_app/home_screen.dart';
+import 'package:grothy_app/signup_screen.dart';
 import 'package:grothy_app/widgets/button_action.dart';
 
 class LoginScreen extends StatelessWidget {
@@ -83,13 +85,10 @@ class LoginScreen extends StatelessWidget {
                 SizedBox(height: 30),
                 InkWell(
                   onTap: () {
-                    Navigator.push(
+                    Navigator.pushAndRemoveUntil(
                       context,
-                      MaterialPageRoute(
-                        builder: (context) {
-                          return HomeScreen();
-                        },
-                      ),
+                      MaterialPageRoute(builder: (context) => BottomNavBar()),
+                      (Route) => false,
                     );
                   },
                   child: ButtonAction(
@@ -110,11 +109,21 @@ class LoginScreen extends StatelessWidget {
                         color: Color(0xff181725),
                       ),
                     ),
-                    Text(
-                      " Singup",
-                      style: TextStyle(
-                        fontWeight: FontWeight.w600,
-                        color: Colors.blue[400],
+                    InkWell(
+                      onTap: () {
+                        Navigator.pushReplacement(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => SignupScreen(),
+                          ),
+                        );
+                      },
+                      child: Text(
+                        " Singup",
+                        style: TextStyle(
+                          fontWeight: FontWeight.w600,
+                          color: Colors.blue[400],
+                        ),
                       ),
                     ),
                   ],

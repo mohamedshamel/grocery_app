@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/login_screen.dart';
 import 'package:grothy_app/signup_screen.dart';
 import 'package:grothy_app/widgets/button_action.dart';
 
@@ -39,7 +40,7 @@ class OnbordingScreen extends StatelessWidget {
                 onTap: () {
                   Navigator.pushReplacement(
                     context,
-                    MaterialPageRoute(builder: (context) => SignupScreen()),
+                    MaterialPageRoute(builder: (context) => LoginScreen()),
                   );
                 },
                 child: ButtonAction(

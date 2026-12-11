@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/login_screen.dart';
 import 'package:grothy_app/widgets/account_info.dart';
 import 'package:grothy_app/widgets/account_personinfo.dart';
 import 'package:grothy_app/widgets/button_action.dart';
@@ -16,7 +17,12 @@ class AccountScreen extends StatelessWidget {
               SizedBox(height: 20.99),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 25),
-                child: AccountPersonInfo(image: 'assets/Afsar Hossen.png', name: 'Afsar Hossen', mail: 'Imshuvo97@gmail.com', iconData: Icons.edit_outlined,),
+                child: AccountPersonInfo(
+                  image: 'assets/Afsar Hossen.png',
+                  name: 'Afsar Hossen',
+                  mail: 'Imshuvo97@gmail.com',
+                  iconData: Icons.edit_outlined,
+                ),
               ),
               SizedBox(height: 30),
               Divider(),
@@ -59,13 +65,22 @@ class AccountScreen extends StatelessWidget {
               Accountinfo(iconname: Icons.error_outline, dataname: "About "),
               Divider(),
               SizedBox(height: 52.3),
-              ButtonAction(
-                margin: 25,
-                color: Color(0xffF2F3F2),
-                text: 'Log out',
-                textcolor: Color(0xff53B175),
-                iconData: Icons.logout,
-                coloricon: Color(0xff53B175),
+              InkWell(
+                onTap: () {
+                  Navigator.pushAndRemoveUntil(
+                    context,
+                    MaterialPageRoute(builder: (context) => LoginScreen()),
+                    (Route) => false,
+                  );
+                },
+                child: ButtonAction(
+                  margin: 25,
+                  color: Color(0xffF2F3F2),
+                  text: 'Log out',
+                  textcolor: Color(0xff53B175),
+                  iconData: Icons.logout,
+                  coloricon: Color(0xff53B175),
+                ),
               ),
             ],
           ),
@@ -74,4 +89,3 @@ class AccountScreen extends StatelessWidget {
     );
   }
 }
-

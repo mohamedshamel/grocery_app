@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grothy_app/filter_screen.dart';
 import 'package:grothy_app/widgets/item_card.dart';
 import 'package:grothy_app/widgets/model_product.dart';
 
@@ -22,7 +23,15 @@ class BeveragesScreen extends StatelessWidget {
                     child: Icon(Icons.arrow_back),
                   ),
                   Text("Beverages", style: TextStyle(fontSize: 20)),
-                  Icon(Icons.tune_outlined),
+                  InkWell(
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(builder: (context) => FilterScreen()),
+                      );
+                    },
+                    child: Icon(Icons.tune_outlined),
+                  ),
                 ],
               ),
             ),
