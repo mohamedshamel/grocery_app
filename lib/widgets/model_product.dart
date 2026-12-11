@@ -85,6 +85,10 @@ List<ProductModel> drinkproduct = [
     price: 4.99,
   ),
 ];
+List<ProductModel> egg_prodcts =[
+
+]
+;
 
 class FindProd {
   String image;
@@ -130,5 +134,43 @@ List<FindProd> baseitems = [
     prodname: "Beverages",
     contanircolor: Color(0xffB7DFF5),
     page: BeveragesScreen(),
+  ),
+];
+List<ProductModel> eggproduct = [
+  ProductModel(
+    image: "assets/Egg Chicken Red.png",
+    nameproduct: "Egg Chicken Red",
+    amountproduct: "4pcs, Price",
+    price: 1.99,
+  ),
+  ProductModel(
+    image: "assets/Egg Chicken White.png",
+    nameproduct: "Egg Chicken White",
+    amountproduct: "180g, Price",
+    price: 1.50,
+  ),
+  ProductModel(
+    image: "assets/Egg Pasta.png",
+    nameproduct: "Egg Pasta",
+    amountproduct: "30gm, Price",
+    price: 15.99,
+  ),
+  ProductModel(
+    image: "assets/Egg Noodles.png",
+    nameproduct: "Egg Noodles",
+    amountproduct: "2L, Price",
+    price: 15.99,
+  ),
+  ProductModel(
+    image: "assets/Mayonnaise Eggless.png",
+    nameproduct: "Mayonnaise Eggless",
+    amountproduct: "473ml, Price",
+    price: 4.99,
+  ),
+  ProductModel(
+    image: "assets/Egg Noodles 2.png",
+    nameproduct: "Egg Noodles",
+    amountproduct: "250g, Price",
+    price: 3.99,
   ),
 ];

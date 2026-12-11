@@ -37,7 +37,9 @@
 ---
 <p align="center">Nectar • Grocery Shopping UI</p>
 ## StatefulWidget Demonstration
-
+<p align="center">
+  <img src="screenshots/searchscreen.jpg" width="200"/>
+</p>
 <p align="center">
   <img src="screenshots/stateful_widget.jpg" width="200"/>
 </p>
